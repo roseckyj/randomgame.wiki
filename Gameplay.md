@@ -11,3 +11,8 @@ po lese pobíhá pár zvířat a my je lovíme -> skóre. + po mapě jsou schova
 
 ## 4) battle barbarian
 hráči vyrábí zbraně, lepší zbraň -> lepší dosah/damage. Kdo umře, jede od nuly. Po lese běhají zvířata, co útočí vždycky na hráče od jisté úrovně zbraní (medvěd jen na toho nejlepšího - negativní zpětná vazba)
+
+## 5) Day O
+na hráče postupně útočí vlny zombie. Každá vlna je těžší, čím víc hráčů, tím víc zombie. Když zombie vyhrajou, jede se od znova (+ můžeme dát hráčům bonus, za to, kam se dostali)
+
+
