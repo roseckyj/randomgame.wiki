@@ -8,3 +8,6 @@ s pomocí daných surovin musíte vyrobit (dopravní) prostředek pro postup do 
 
 ## 3) lovci a sběrači
 po lese pobíhá pár zvířat a my je lovíme -> skóre. + po mapě jsou schovaný bobule -> skóre
+
+## 4) battle barbarian
+hráči vyrábí zbraně, lepší zbraň -> lepší dosah/damage. Kdo umře, jede od nuly. Po lese běhají zvířata, co útočí vždycky na hráče od jisté úrovně zbraní (medvěd jen na toho nejlepšího - negativní zpětná vazba)
