@@ -8,4 +8,4 @@ s pomocí daných surovin musíte vyrobit (dopravní) prostředek pro postup do 
 
 ## 3) lovci a sběrači
 po lese pobíhá pár zvířat a my je lovíme -> skóre
-+ po mapě jsou schovaný bobule -> skóre
+'+ po mapě jsou schovaný bobule -> skóre
