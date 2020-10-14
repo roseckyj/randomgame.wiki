@@ -15,4 +15,5 @@ hráči vyrábí zbraně, lepší zbraň -> lepší dosah/damage. Kdo umře, jed
 ## 5) Day O
 na hráče postupně útočí vlny zombie. Každá vlna je těžší, čím víc hráčů, tím víc zombie. Když zombie vyhrajou, jede se od znova (+ můžeme dát hráčům bonus, za to, kam se dostali)
 
-
+## 6) Duha hadr
+musíme dojít z bodu A do bodu B, najít si cestu a vyhnout se debilnímu myslivcovi
