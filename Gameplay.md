@@ -15,7 +15,9 @@ hráči vyrábí zbraně, lepší zbraň -> lepší dosah/damage. Kdo umře, jed
 ## 5) Day O
 na hráče postupně útočí vlny zombie. Každá vlna je těžší, čím víc hráčů, tím víc zombie. Když zombie vyhrajou, jede se od znova (+ můžeme dát hráčům bonus, za to, kam se dostali)
 
-něco jako [tohle](https://store.steampowered.com/app/1402820/Hostile_Mars/?fbeustr&id=23845959734710227&fbclid=IwAR1mEiofm9yncCZfTxpxTyxNYi-L_Dn06eTmHUjj-MxgyiNyhZenjTmQLyk). Je to v betě a narazil jsem na to náhodou ale přijde mi to hratelný.
+> Pasťa: něco jako [tohle](https://store.steampowered.com/app/1402820/Hostile_Mars/?fbeustr&id=23845959734710227&fbclid=IwAR1mEiofm9yncCZfTxpxTyxNYi-L_Dn06eTmHUjj-MxgyiNyhZenjTmQLyk). Je to v betě a narazil jsem na to náhodou ale přijde mi to hratelný.
+
+> Pasťa: tohle mi přijde dobrý
 
 ## 6) Duha hadr
 musíme dojít z bodu A do bodu B, najít si cestu a vyhnout se debilnímu myslivcovi. + večer si musíme postavit přístřešek, aby na nás nechcalo.
